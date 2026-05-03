@@ -1,0 +1,6 @@
+[submodule "front"]
+	path = front
+	url = https://github.com/JonasBernardino/llm-code-review-platform-web.git
+[submodule "api"]
+	path = api
+	url = https://github.com/JonasBernardino/llm-code-review-platform-api.git
